@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Answer</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffe6f0;
+    padding-top: 100px;
+  }
+
+  button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    background-color: #ff4d6d;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+
+  #answer {
+    margin-top: 30px;
+    font-size: 28px;
+    color: #d6336c;
+    display: none;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Processing your proposal...</h1>
+
+<button onclick="showAnswer()">Click to see the result</button>
+
+<div id="answer">✔ Proposal Accepted — Yes, I choose you ❤️</div>
+
+<script>
+function showAnswer() {
+  document.getElementById("answer").style.display = "block";
+}
+</script>
+
+</body>
+</html>
